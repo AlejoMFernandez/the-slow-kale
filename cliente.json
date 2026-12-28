@@ -1,0 +1,1579 @@
+{
+ "id": "the-slow-kale",
+ "nombre": "The Slow Kale",
+ "pais": "AR",
+ "idioma": "es",
+ "modo": "demo",
+ "whatsapp": "",
+ "instagram": "theslowkale",
+ "prefijoPedido": "TSK",
+ "supabase": {
+  "url": "",
+  "anonKey": ""
+ },
+ "marca": {
+  "logo": "img/logo.svg",
+  "logoPanel": "img/logo-claro.svg",
+  "logoClaro": "img/logo-claro.svg",
+  "favicon": "img/favicon.png",
+  "isotipo": "img/caracol.svg",
+  "colores": {
+   "fondo": "#ECEEEB",
+   "superficie": "#FFFFFF",
+   "texto": "#2F4A35",
+   "primario": "#9C2F60",
+   "acento": "#CAE19D",
+   "borde": "#CDD3C6"
+  },
+  "fuentes": {
+   "titulos": "Figtree, system-ui, sans-serif",
+   "texto": "Figtree, system-ui, sans-serif",
+   "googleFonts": "",
+   "css": "css/fuentes.css"
+  },
+  "estilo": {
+   "forma": "redondeada",
+   "sombra": "suave",
+   "borde": "1.5px",
+   "mayusculas": false
+  }
+ },
+ "modulos": {
+  "carta": true,
+  "carrito": true,
+  "reservas": false,
+  "admin": true
+ },
+ "horarios": {
+  "lun": [
+   [
+    "09:00",
+    "19:00"
+   ]
+  ],
+  "mar": [
+   [
+    "09:00",
+    "19:00"
+   ]
+  ],
+  "mie": [
+   [
+    "09:00",
+    "19:00"
+   ]
+  ],
+  "jue": [
+   [
+    "09:00",
+    "19:00"
+   ]
+  ],
+  "vie": [
+   [
+    "09:00",
+    "19:00"
+   ]
+  ],
+  "sab": [
+   [
+    "10:00",
+    "18:00"
+   ]
+  ],
+  "dom": [
+   [
+    "10:00",
+    "18:00"
+   ]
+  ]
+ },
+ "sucursales": [
+  {
+   "id": "colegiales",
+   "nombre": "Colegiales",
+   "direccion": "Concepción Arenal 2965",
+   "whatsapp": "",
+   "horarios": {
+    "lun": [
+     [
+      "09:00",
+      "19:00"
+     ]
+    ],
+    "mar": [
+     [
+      "09:00",
+      "19:00"
+     ]
+    ],
+    "mie": [
+     [
+      "09:00",
+      "19:00"
+     ]
+    ],
+    "jue": [
+     [
+      "09:00",
+      "19:00"
+     ]
+    ],
+    "vie": [
+     [
+      "09:00",
+      "19:00"
+     ]
+    ],
+    "sab": [
+     [
+      "10:00",
+      "18:00"
+     ]
+    ],
+    "dom": [
+     [
+      "10:00",
+      "18:00"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "barrancas",
+   "nombre": "Barrancas de Belgrano",
+   "direccion": "Echeverría 1550",
+   "whatsapp": "",
+   "horarios": {
+    "lun": [
+     [
+      "08:00",
+      "19:00"
+     ]
+    ],
+    "mar": [
+     [
+      "08:00",
+      "19:00"
+     ]
+    ],
+    "mie": [
+     [
+      "08:00",
+      "19:00"
+     ]
+    ],
+    "jue": [
+     [
+      "08:00",
+      "19:00"
+     ]
+    ],
+    "vie": [
+     [
+      "08:00",
+      "19:00"
+     ]
+    ],
+    "sab": [
+     [
+      "09:00",
+      "19:00"
+     ]
+    ],
+    "dom": [
+     [
+      "09:00",
+      "19:00"
+     ]
+    ]
+   }
+  }
+ ],
+ "pedidos": {
+  "salidas": [
+   "whatsapp",
+   "mercadopago"
+  ],
+  "tipos": [
+   "retiro"
+  ],
+  "minimo": 0,
+  "retiroHoy": {
+   "cadaMin": 15,
+   "prepMin": 20,
+   "asap": true
+  }
+ },
+ "pagos": {
+  "mercadopago": {
+   "endpoint": "https://kit-demos-amf.vercel.app/api/mp-preference",
+   "modo": "sandbox"
+  }
+ },
+ "carta": {
+  "categorias": [
+   {
+    "id": "allday",
+    "nombre": "All day"
+   },
+   {
+    "id": "bowls",
+    "nombre": "Bowls"
+   },
+   {
+    "id": "base",
+    "nombre": "Armá tu plato: base"
+   },
+   {
+    "id": "proteina",
+    "nombre": "Armá tu plato: proteína"
+   },
+   {
+    "id": "toppings",
+    "nombre": "Armá tu plato: toppings"
+   },
+   {
+    "id": "aderezo",
+    "nombre": "Armá tu plato: aderezos"
+   },
+   {
+    "id": "sandwiches",
+    "nombre": "Sandwiches"
+   },
+   {
+    "id": "wraps",
+    "nombre": "Wraps"
+   },
+   {
+    "id": "omelettes",
+    "nombre": "Omelettes"
+   },
+   {
+    "id": "protein",
+    "nombre": "Protein club"
+   },
+   {
+    "id": "juice",
+    "nombre": "Juice club"
+   },
+   {
+    "id": "cafe",
+    "nombre": "Café e infusiones"
+   },
+   {
+    "id": "pasteleria",
+    "nombre": "Pastelería"
+   },
+   {
+    "id": "armado",
+    "nombre": "Plato armado en la web",
+    "tienda": true
+   }
+  ],
+  "productos": [
+   {
+    "id": "huevos-revueltos",
+    "categoria": "allday",
+    "nombre": "Huevos revueltos",
+    "descripcion": "Pan tostado integral, huevos revueltos, queso crema.",
+    "precio": 15100,
+    "foto": "img/carta/huevos.webp",
+    "etiquetas": [
+     "veggie"
+    ]
+   },
+   {
+    "id": "tostadas",
+    "categoria": "allday",
+    "nombre": "Tostadas",
+    "descripcion": "Pan tostado integral o sin gluten, queso crema, mermelada casera de temporada.",
+    "precio": 11100,
+    "etiquetas": [
+     "veggie"
+    ]
+   },
+   {
+    "id": "yogurt-granola",
+    "categoria": "allday",
+    "nombre": "Yogurt con granola",
+    "descripcion": "Yogurt natural, granola TSK, frutas de estación.",
+    "precio": 15800,
+    "foto": "img/carta/yogurt.webp",
+    "etiquetas": [
+     "veggie"
+    ]
+   },
+   {
+    "id": "avocado-toast",
+    "categoria": "allday",
+    "nombre": "Avocado toast",
+    "descripcion": "Pan tostado integral, puré de palta, huevos revueltos, edamame, gomasio de sésamo.",
+    "precio": 15400,
+    "foto": "img/carta/avocado-toast.webp",
+    "etiquetas": [
+     "veggie"
+    ]
+   },
+   {
+    "id": "pancakes",
+    "categoria": "allday",
+    "nombre": "Pancakes",
+    "descripcion": "Frutas de estación, miel.",
+    "precio": 13800,
+    "foto": "img/carta/pancakes.webp",
+    "etiquetas": [
+     "veggie"
+    ]
+   },
+   {
+    "id": "acai-granola",
+    "categoria": "allday",
+    "nombre": "Açaí con granola",
+    "descripcion": "Açaí, granola TSK, frutas de estación.",
+    "precio": 19800,
+    "etiquetas": [
+     "vegano"
+    ]
+   },
+   {
+    "id": "chia-pudding",
+    "categoria": "allday",
+    "nombre": "Chía pudding",
+    "descripcion": "Granola TSK, frutas de estación.",
+    "precio": 16800,
+    "etiquetas": [
+     "vegano"
+    ]
+   },
+   {
+    "id": "plato-frutas",
+    "categoria": "allday",
+    "nombre": "Plato de frutas",
+    "descripcion": "",
+    "precio": 8800,
+    "etiquetas": [
+     "vegano"
+    ]
+   },
+   {
+    "id": "garden-bowl",
+    "categoria": "allday",
+    "nombre": "Garden bowl",
+    "descripcion": "Boniato, kale, huevos revueltos, palta.",
+    "precio": 17800,
+    "etiquetas": [
+     "veggie"
+    ]
+   },
+   {
+    "id": "tostado",
+    "categoria": "allday",
+    "nombre": "Tostado de jamón y queso",
+    "descripcion": "Pan ciabatta TSK, jamón, queso.",
+    "precio": 14700
+   },
+   {
+    "id": "bali-breakfast",
+    "categoria": "allday",
+    "nombre": "Bali breakfast",
+    "descripcion": "Dos huevos a la plancha, boniato, palta, frutos secos, yogurt, granola, frutas.",
+    "precio": 18800
+   },
+   {
+    "id": "x-proteina",
+    "categoria": "allday",
+    "nombre": "Extra: proteína para el yogurt",
+    "descripcion": "",
+    "precio": 4200
+   },
+   {
+    "id": "x-tofu",
+    "categoria": "allday",
+    "nombre": "Extra: tofu para el garden bowl",
+    "descripcion": "",
+    "precio": 8000
+   },
+   {
+    "id": "x-tomate",
+    "categoria": "allday",
+    "nombre": "Extra: tomate para el tostado",
+    "descripcion": "",
+    "precio": 3000
+   },
+   {
+    "id": "bowl-pollo",
+    "categoria": "bowls",
+    "nombre": "Pollo",
+    "descripcion": "Quínoa, tomate cherry, maíz, palta, zanahorias asadas.",
+    "precio": 34600,
+    "foto": "img/carta/b-pollo.webp",
+    "etiquetas": [
+     "singluten"
+    ]
+   },
+   {
+    "id": "bowl-tofu",
+    "categoria": "bowls",
+    "nombre": "Tofu orgánico",
+    "descripcion": "Quínoa, palta, hongos, espinaca, maíz.",
+    "precio": 35800,
+    "foto": "img/carta/b-tofu.webp",
+    "etiquetas": [
+     "singluten",
+     "vegano"
+    ]
+   },
+   {
+    "id": "bowl-lango",
+    "categoria": "bowls",
+    "nombre": "Lango",
+    "descripcion": "Arroz yamaní, remolacha, boniatos al curry, pickles de frutas, almendras.",
+    "precio": 36700,
+    "foto": "img/carta/b-lango.webp",
+    "etiquetas": [
+     "singluten"
+    ]
+   },
+   {
+    "id": "bowl-lomo",
+    "categoria": "bowls",
+    "nombre": "Lomo",
+    "descripcion": "Arroz yamaní, pickles de cebolla, maíz, palta, brócoli.",
+    "precio": 39100,
+    "foto": "img/carta/b-lomo.webp",
+    "etiquetas": [
+     "singluten"
+    ]
+   },
+   {
+    "id": "v-nuez",
+    "categoria": "bowls",
+    "nombre": "Vinagreta de nuez",
+    "descripcion": "",
+    "precio": 1650
+   },
+   {
+    "id": "v-clasica",
+    "categoria": "bowls",
+    "nombre": "Vinagreta clásica",
+    "descripcion": "",
+    "precio": 1650
+   },
+   {
+    "id": "v-asiatica",
+    "categoria": "bowls",
+    "nombre": "Vinagreta asiática",
+    "descripcion": "",
+    "precio": 1650
+   },
+   {
+    "id": "v-yogurt",
+    "categoria": "bowls",
+    "nombre": "Vinagreta de yogurt",
+    "descripcion": "",
+    "precio": 1650
+   },
+   {
+    "id": "s-atun",
+    "categoria": "sandwiches",
+    "nombre": "Atún",
+    "descripcion": "Queso crema, pepinos, cebolla morada, akusay, ciabatta TSK.",
+    "precio": 22600
+   },
+   {
+    "id": "s-lomito",
+    "categoria": "sandwiches",
+    "nombre": "Lomito ahumado",
+    "descripcion": "Queso tybo, pesto de albahaca, rúcula, ciabatta TSK.",
+    "precio": 19900
+   },
+   {
+    "id": "s-caesar",
+    "categoria": "sandwiches",
+    "nombre": "Pollo caesar",
+    "descripcion": "Akusay, parmesano, palta, pollo a la plancha, aderezo caesar, ciabatta TSK.",
+    "precio": 25400
+   },
+   {
+    "id": "power-wrap",
+    "categoria": "wraps",
+    "nombre": "Power wrap",
+    "descripcion": "Pollo, arroz yamaní, palta, cherry.",
+    "precio": 21400
+   },
+   {
+    "id": "beef-wrap",
+    "categoria": "wraps",
+    "nombre": "Beef wrap",
+    "descripcion": "Carne braseada, cherry confitado, vegetales salteados, queso fontina y dip de palta.",
+    "precio": 22100
+   },
+   {
+    "id": "eggs-wrap",
+    "categoria": "wraps",
+    "nombre": "Eggs wrap",
+    "descripcion": "Queso fontina, tomate, verdes, huevo revuelto, pesto de albahaca.",
+    "precio": 19600,
+    "foto": "img/carta/eggs-wrap.webp",
+    "etiquetas": [
+     "veggie"
+    ]
+   },
+   {
+    "id": "veggie-wrap",
+    "categoria": "wraps",
+    "nombre": "Veggie wrap",
+    "descripcion": "Vegetales salteados, queso fontina, hongos cocidos, cherry confitado y dip de ricota y nuez.",
+    "precio": 19200
+   },
+   {
+    "id": "x-papas",
+    "categoria": "wraps",
+    "nombre": "Extra: papas",
+    "descripcion": "",
+    "precio": 3800
+   },
+   {
+    "id": "omelette",
+    "categoria": "omelettes",
+    "nombre": "Clásico",
+    "descripcion": "",
+    "precio": 11650,
+    "foto": "img/carta/omelette.webp",
+    "etiquetas": [
+     "veggie",
+     "singluten"
+    ]
+   },
+   {
+    "id": "o-portobello",
+    "categoria": "omelettes",
+    "nombre": "Extra: portobello",
+    "descripcion": "",
+    "precio": 4700
+   },
+   {
+    "id": "o-fontina",
+    "categoria": "omelettes",
+    "nombre": "Extra: queso fontina o parmesano",
+    "descripcion": "",
+    "precio": 3300
+   },
+   {
+    "id": "o-tomate",
+    "categoria": "omelettes",
+    "nombre": "Extra: tomate",
+    "descripcion": "",
+    "precio": 2900
+   },
+   {
+    "id": "o-verdes",
+    "categoria": "omelettes",
+    "nombre": "Extra: verdes",
+    "descripcion": "",
+    "precio": 3100
+   },
+   {
+    "id": "o-palta",
+    "categoria": "omelettes",
+    "nombre": "Extra: palta",
+    "descripcion": "",
+    "precio": 4400
+   },
+   {
+    "id": "o-lomito",
+    "categoria": "omelettes",
+    "nombre": "Extra: lomito (fiambre)",
+    "descripcion": "",
+    "precio": 3900
+   },
+   {
+    "id": "cacao-power",
+    "categoria": "protein",
+    "nombre": "Cacao power",
+    "descripcion": "Whey protein, cacao, leche a elección, banana. Endulzado con dátiles.",
+    "precio": 14600
+   },
+   {
+    "id": "matcha-power",
+    "categoria": "protein",
+    "nombre": "Matcha power",
+    "descripcion": "Whey protein, matcha, leche a elección, banana. Endulzado con dátiles.",
+    "precio": 14600
+   },
+   {
+    "id": "blue-power",
+    "categoria": "protein",
+    "nombre": "Blue power",
+    "descripcion": "Whey protein, arándanos, banana, leche a elección, avena. Endulzado con dátiles.",
+    "precio": 14600
+   },
+   {
+    "id": "x-colageno",
+    "categoria": "protein",
+    "nombre": "Extra: colágeno",
+    "descripcion": "",
+    "precio": 4100
+   },
+   {
+    "id": "yellow-fresh",
+    "categoria": "juice",
+    "nombre": "Yellow fresh",
+    "descripcion": "Kiwi, ananá, pera, limón.",
+    "precio": 8800
+   },
+   {
+    "id": "slow-berry",
+    "categoria": "juice",
+    "nombre": "Slow berry",
+    "descripcion": "Frutilla, banana, lima.",
+    "precio": 8800
+   },
+   {
+    "id": "tropical-ginger",
+    "categoria": "juice",
+    "nombre": "Tropical ginger",
+    "descripcion": "Jengibre, mango, ananá, naranja, miel.",
+    "precio": 8800,
+    "foto": "img/carta/ginger.webp"
+   },
+   {
+    "id": "golden-natural",
+    "categoria": "juice",
+    "nombre": "Golden natural",
+    "descripcion": "Zanahoria, manzana, jengibre, limón, naranja, cúrcuma.",
+    "precio": 8800
+   },
+   {
+    "id": "pink-balance",
+    "categoria": "juice",
+    "nombre": "Pink balance",
+    "descripcion": "Frutilla, zanahoria, remolacha, jengibre, jugo de naranja.",
+    "precio": 8800
+   },
+   {
+    "id": "detox",
+    "categoria": "juice",
+    "nombre": "Detox, vaso",
+    "descripcion": "Manzana, espinaca, ananá, apio, lima, pepino.",
+    "precio": 7500,
+    "foto": "img/carta/detox.webp"
+   },
+   {
+    "id": "detox-j",
+    "categoria": "juice",
+    "nombre": "Detox, jarra",
+    "descripcion": "",
+    "precio": 19800
+   },
+   {
+    "id": "naranja",
+    "categoria": "juice",
+    "nombre": "Jugo de naranja, vaso",
+    "descripcion": "",
+    "precio": 7400
+   },
+   {
+    "id": "naranja-j",
+    "categoria": "juice",
+    "nombre": "Jugo de naranja, jarra",
+    "descripcion": "",
+    "precio": 19800
+   },
+   {
+    "id": "pomelada",
+    "categoria": "juice",
+    "nombre": "Pomelada, vaso",
+    "descripcion": "",
+    "precio": 7300
+   },
+   {
+    "id": "pomelada-j",
+    "categoria": "juice",
+    "nombre": "Pomelada, jarra",
+    "descripcion": "",
+    "precio": 19500
+   },
+   {
+    "id": "limonada",
+    "categoria": "juice",
+    "nombre": "Limonada, vaso",
+    "descripcion": "",
+    "precio": 7300,
+    "foto": "img/carta/limonada.webp"
+   },
+   {
+    "id": "limonada-j",
+    "categoria": "juice",
+    "nombre": "Limonada, jarra",
+    "descripcion": "",
+    "precio": 19500
+   },
+   {
+    "id": "limonada-fr",
+    "categoria": "juice",
+    "nombre": "Limonada de frutos rojos, vaso",
+    "descripcion": "",
+    "precio": 7300
+   },
+   {
+    "id": "energy-boost",
+    "categoria": "juice",
+    "nombre": "Energy boost",
+    "descripcion": "Shot corto e intenso. Ingredientes del día.",
+    "precio": 3600
+   },
+   {
+    "id": "cafe-espresso",
+    "categoria": "cafe",
+    "nombre": "Espresso",
+    "descripcion": "",
+    "precio": 5000
+   },
+   {
+    "id": "cafe-lungo",
+    "categoria": "cafe",
+    "nombre": "Lungo",
+    "descripcion": "",
+    "precio": 5200
+   },
+   {
+    "id": "cafe-doppio",
+    "categoria": "cafe",
+    "nombre": "Doppio",
+    "descripcion": "",
+    "precio": 5400
+   },
+   {
+    "id": "cafe-americano",
+    "categoria": "cafe",
+    "nombre": "Americano",
+    "descripcion": "",
+    "precio": 5400
+   },
+   {
+    "id": "cafe-macchiato",
+    "categoria": "cafe",
+    "nombre": "Macchiato",
+    "descripcion": "",
+    "precio": 5400
+   },
+   {
+    "id": "cafe-cortado",
+    "categoria": "cafe",
+    "nombre": "Cortado",
+    "descripcion": "",
+    "precio": 5500
+   },
+   {
+    "id": "cafe-magic",
+    "categoria": "cafe",
+    "nombre": "Magic",
+    "descripcion": "",
+    "precio": 5600
+   },
+   {
+    "id": "cafe-flat-white",
+    "categoria": "cafe",
+    "nombre": "Flat white",
+    "descripcion": "",
+    "precio": 6600
+   },
+   {
+    "id": "cafe-cappuccino",
+    "categoria": "cafe",
+    "nombre": "Cappuccino",
+    "descripcion": "",
+    "precio": 6500
+   },
+   {
+    "id": "cafe-latte",
+    "categoria": "cafe",
+    "nombre": "Latte",
+    "descripcion": "",
+    "precio": 6800,
+    "foto": "img/carta/latte.webp"
+   },
+   {
+    "id": "cafe-pistacho-latte",
+    "categoria": "cafe",
+    "nombre": "Pistacho latte",
+    "descripcion": "",
+    "precio": 8100,
+    "foto": "img/carta/cappuccino.webp"
+   },
+   {
+    "id": "cafe-mocaccino-m",
+    "categoria": "cafe",
+    "nombre": "Mocaccino M",
+    "descripcion": "",
+    "precio": 6800
+   },
+   {
+    "id": "cafe-mocaccino-l",
+    "categoria": "cafe",
+    "nombre": "Mocaccino L",
+    "descripcion": "",
+    "precio": 7000
+   },
+   {
+    "id": "cafe-dirty-chai-latte",
+    "categoria": "cafe",
+    "nombre": "Dirty chai latte",
+    "descripcion": "",
+    "precio": 6800
+   },
+   {
+    "id": "cafe-cold-brew",
+    "categoria": "cafe",
+    "nombre": "Cold brew",
+    "descripcion": "",
+    "precio": 7100
+   },
+   {
+    "id": "cafe-iced-coffee",
+    "categoria": "cafe",
+    "nombre": "Iced coffee",
+    "descripcion": "",
+    "precio": 7200
+   },
+   {
+    "id": "cafe-iced-flat-white",
+    "categoria": "cafe",
+    "nombre": "Iced flat white",
+    "descripcion": "",
+    "precio": 7500
+   },
+   {
+    "id": "cafe-iced-latte",
+    "categoria": "cafe",
+    "nombre": "Iced latte",
+    "descripcion": "",
+    "precio": 7700
+   },
+   {
+    "id": "cafe-iced-mochaccino",
+    "categoria": "cafe",
+    "nombre": "Iced mochaccino",
+    "descripcion": "",
+    "precio": 7500
+   },
+   {
+    "id": "cafe-iced-matcha-latte",
+    "categoria": "cafe",
+    "nombre": "Iced matcha latte",
+    "descripcion": "",
+    "precio": 8800
+   },
+   {
+    "id": "cafe-matcha-latte-m",
+    "categoria": "cafe",
+    "nombre": "Matcha latte M",
+    "descripcion": "",
+    "precio": 7800
+   },
+   {
+    "id": "cafe-matcha-latte-l",
+    "categoria": "cafe",
+    "nombre": "Matcha latte L",
+    "descripcion": "",
+    "precio": 8600
+   },
+   {
+    "id": "cafe-chai",
+    "categoria": "cafe",
+    "nombre": "Chai",
+    "descripcion": "",
+    "precio": 5800
+   },
+   {
+    "id": "cafe-chai-latte",
+    "categoria": "cafe",
+    "nombre": "Chai latte",
+    "descripcion": "",
+    "precio": 6200
+   },
+   {
+    "id": "cafe-te",
+    "categoria": "cafe",
+    "nombre": "Té",
+    "descripcion": "",
+    "precio": 6100
+   },
+   {
+    "id": "cafe-submarino-m",
+    "categoria": "cafe",
+    "nombre": "Submarino M",
+    "descripcion": "",
+    "precio": 6300
+   },
+   {
+    "id": "cafe-submarino-l",
+    "categoria": "cafe",
+    "nombre": "Submarino L",
+    "descripcion": "",
+    "precio": 7200
+   },
+   {
+    "id": "cafe-extra-shot-de-cafe",
+    "categoria": "cafe",
+    "nombre": "Extra: shot de café",
+    "descripcion": "",
+    "precio": 3300
+   },
+   {
+    "id": "cafe-extra-leche-de-avena-oatly",
+    "categoria": "cafe",
+    "nombre": "Extra: leche de avena Oatly",
+    "descripcion": "",
+    "precio": 1400
+   },
+   {
+    "id": "barrita",
+    "categoria": "pasteleria",
+    "nombre": "Barrita proteica",
+    "descripcion": "Con whey protein, sin azúcar.",
+    "precio": 7100,
+    "etiquetas": [
+     "singluten",
+     "casa"
+    ]
+   },
+   {
+    "id": "chipa",
+    "categoria": "pasteleria",
+    "nombre": "Chipá",
+    "descripcion": "",
+    "precio": 5900,
+    "foto": "img/carta/chipa.webp",
+    "etiquetas": [
+     "singluten",
+     "casa"
+    ]
+   },
+   {
+    "id": "cookie-3",
+    "categoria": "pasteleria",
+    "nombre": "Cookie 3 chocolates",
+    "descripcion": "",
+    "precio": 7000,
+    "foto": "img/carta/cookie3.webp"
+   },
+   {
+    "id": "cookie-pistacho",
+    "categoria": "pasteleria",
+    "nombre": "Cookie pistacho y chocolate blanco",
+    "descripcion": "",
+    "precio": 7500
+   },
+   {
+    "id": "croissant",
+    "categoria": "pasteleria",
+    "nombre": "Croissant",
+    "descripcion": "",
+    "precio": 5400,
+    "foto": "img/carta/croissant.webp"
+   },
+   {
+    "id": "medialuna",
+    "categoria": "pasteleria",
+    "nombre": "Medialuna",
+    "descripcion": "",
+    "precio": 4450
+   },
+   {
+    "id": "medialuna-r",
+    "categoria": "pasteleria",
+    "nombre": "Medialuna rellena",
+    "descripcion": "",
+    "precio": 7200
+   },
+   {
+    "id": "roll-canela",
+    "categoria": "pasteleria",
+    "nombre": "Roll de canela",
+    "descripcion": "",
+    "precio": 8200,
+    "foto": "img/carta/canela.webp"
+   },
+   {
+    "id": "roll-manzana",
+    "categoria": "pasteleria",
+    "nombre": "Roll de manzana",
+    "descripcion": "",
+    "precio": 8500
+   },
+   {
+    "id": "datiles",
+    "categoria": "pasteleria",
+    "nombre": "Dátiles, por unidad",
+    "descripcion": "Bañados en chocolate 70 %, sin azúcar agregada.",
+    "precio": 7200,
+    "etiquetas": [
+     "singluten",
+     "casa"
+    ]
+   },
+   {
+    "id": "ing-fideos-kale",
+    "categoria": "base",
+    "nombre": "Fideos de kale",
+    "descripcion": "",
+    "precio": 7500,
+    "foto": "img/ing/fideos-kale-c.webp"
+   },
+   {
+    "id": "ing-yamani",
+    "categoria": "base",
+    "nombre": "Arroz yamaní",
+    "descripcion": "",
+    "precio": 7000,
+    "foto": "img/ing/yamani-c.webp"
+   },
+   {
+    "id": "ing-quinoa",
+    "categoria": "base",
+    "nombre": "Quínoa",
+    "descripcion": "",
+    "precio": 7900,
+    "foto": "img/ing/quinoa-c.webp"
+   },
+   {
+    "id": "ing-fideos-arroz",
+    "categoria": "base",
+    "nombre": "Fideos de arroz",
+    "descripcion": "",
+    "precio": 7800,
+    "foto": "img/ing/fideos-arroz-c.webp"
+   },
+   {
+    "id": "ing-verdes",
+    "categoria": "base",
+    "nombre": "Mix de verdes",
+    "descripcion": "",
+    "precio": 6200,
+    "foto": "img/ing/verdes-c.webp"
+   },
+   {
+    "id": "ing-lentejas",
+    "categoria": "base",
+    "nombre": "Lentejas",
+    "descripcion": "",
+    "precio": 7100,
+    "foto": "img/ing/lentejas-c.webp"
+   },
+   {
+    "id": "ing-tofu",
+    "categoria": "proteina",
+    "nombre": "Tofu orgánico",
+    "descripcion": "",
+    "precio": 9800,
+    "foto": "img/ing/tofu-c.webp"
+   },
+   {
+    "id": "ing-langostinos",
+    "categoria": "proteina",
+    "nombre": "Langostinos",
+    "descripcion": "",
+    "precio": 11000,
+    "foto": "img/ing/langostinos-c.webp"
+   },
+   {
+    "id": "ing-pollo",
+    "categoria": "proteina",
+    "nombre": "Pollo pastoril",
+    "descripcion": "",
+    "precio": 9100,
+    "foto": "img/ing/pollo-c.webp"
+   },
+   {
+    "id": "ing-lomo",
+    "categoria": "proteina",
+    "nombre": "Lomo",
+    "descripcion": "",
+    "precio": 14900,
+    "foto": "img/ing/lomo-c.webp"
+   },
+   {
+    "id": "ing-huevo",
+    "categoria": "proteina",
+    "nombre": "Huevo mollet",
+    "descripcion": "",
+    "precio": 5000,
+    "foto": "img/ing/huevo-c.webp"
+   },
+   {
+    "id": "ing-halloumi",
+    "categoria": "proteina",
+    "nombre": "Halloumi",
+    "descripcion": "",
+    "precio": 9600,
+    "foto": "img/ing/halloumi-c.webp"
+   },
+   {
+    "id": "ing-trucha",
+    "categoria": "proteina",
+    "nombre": "Trucha",
+    "descripcion": "",
+    "precio": 14100,
+    "foto": "img/ing/trucha-c.webp"
+   },
+   {
+    "id": "ing-palta",
+    "categoria": "toppings",
+    "nombre": "Palta",
+    "descripcion": "",
+    "precio": 4600,
+    "foto": "img/ing/palta-c.webp"
+   },
+   {
+    "id": "ing-cherry",
+    "categoria": "toppings",
+    "nombre": "Tomate cherry",
+    "descripcion": "",
+    "precio": 3800,
+    "foto": "img/ing/cherry-c.webp"
+   },
+   {
+    "id": "ing-choclo",
+    "categoria": "toppings",
+    "nombre": "Choclo",
+    "descripcion": "",
+    "precio": 3600,
+    "foto": "img/ing/choclo-c.webp"
+   },
+   {
+    "id": "ing-pickles",
+    "categoria": "toppings",
+    "nombre": "Pickles de cebolla",
+    "descripcion": "",
+    "precio": 4100,
+    "foto": "img/ing/pickles-c.webp"
+   },
+   {
+    "id": "ing-edamame",
+    "categoria": "toppings",
+    "nombre": "Edamame",
+    "descripcion": "",
+    "precio": 4600,
+    "foto": "img/ing/edamame-c.webp"
+   },
+   {
+    "id": "ing-portobello",
+    "categoria": "toppings",
+    "nombre": "Hongos portobello",
+    "descripcion": "",
+    "precio": 5500,
+    "foto": "img/ing/portobello-c.webp"
+   },
+   {
+    "id": "ing-boniatos",
+    "categoria": "toppings",
+    "nombre": "Boniatos al curry",
+    "descripcion": "",
+    "precio": 4800,
+    "foto": "img/ing/boniatos-c.webp"
+   },
+   {
+    "id": "ing-brocoli",
+    "categoria": "toppings",
+    "nombre": "Brócoli",
+    "descripcion": "",
+    "precio": 4500,
+    "foto": "img/ing/brocoli-c.webp"
+   },
+   {
+    "id": "ing-zanahorias",
+    "categoria": "toppings",
+    "nombre": "Zanahorias asadas",
+    "descripcion": "",
+    "precio": 4400,
+    "foto": "img/ing/zanahorias-c.webp"
+   },
+   {
+    "id": "ing-remolacha",
+    "categoria": "toppings",
+    "nombre": "Remolacha",
+    "descripcion": "",
+    "precio": 4000,
+    "foto": "img/ing/remolacha-c.webp"
+   },
+   {
+    "id": "ing-mango",
+    "categoria": "toppings",
+    "nombre": "Pickles de mango",
+    "descripcion": "Pickles de mango y ananá.",
+    "precio": 4500,
+    "foto": "img/ing/mango-c.webp"
+   },
+   {
+    "id": "ing-almendras",
+    "categoria": "toppings",
+    "nombre": "Almendras tostadas",
+    "descripcion": "",
+    "precio": 5000,
+    "foto": "img/ing/almendras-c.webp"
+   },
+   {
+    "id": "ing-stracciatella",
+    "categoria": "toppings",
+    "nombre": "Stracciatella",
+    "descripcion": "",
+    "precio": 6100,
+    "foto": "img/ing/stracciatella-c.webp"
+   },
+   {
+    "id": "ing-reliquia",
+    "categoria": "toppings",
+    "nombre": "Tomate reliquia",
+    "descripcion": "",
+    "precio": 5900,
+    "foto": "img/ing/reliquia-c.webp"
+   },
+   {
+    "id": "ing-esparragos",
+    "categoria": "toppings",
+    "nombre": "Espárragos",
+    "descripcion": "",
+    "precio": 4700,
+    "foto": "img/ing/esparragos-c.webp"
+   },
+   {
+    "id": "ing-calabaza",
+    "categoria": "toppings",
+    "nombre": "Calabaza",
+    "descripcion": "Con leche de coco y miel.",
+    "precio": 4800,
+    "foto": "img/ing/calabaza-c.webp"
+   },
+   {
+    "id": "ing-coliflor",
+    "categoria": "toppings",
+    "nombre": "Coliflor gratinado",
+    "descripcion": "Con curry.",
+    "precio": 4900,
+    "foto": "img/ing/coliflor-c.webp"
+   },
+   {
+    "id": "ing-espinaca",
+    "categoria": "toppings",
+    "nombre": "Espinaca",
+    "descripcion": "Con limón y almendras.",
+    "precio": 4700,
+    "foto": "img/ing/espinaca-c.webp"
+   },
+   {
+    "id": "ing-papines",
+    "categoria": "toppings",
+    "nombre": "Papines",
+    "descripcion": "",
+    "precio": 4300,
+    "foto": "img/ing/papines-c.webp"
+   },
+   {
+    "id": "ing-batata",
+    "categoria": "toppings",
+    "nombre": "Batata",
+    "descripcion": "",
+    "precio": 4600,
+    "foto": "img/ing/batata-c.webp"
+   },
+   {
+    "id": "ing-zucchini",
+    "categoria": "toppings",
+    "nombre": "Zucchini",
+    "descripcion": "",
+    "precio": 4550,
+    "foto": "img/ing/zucchini-c.webp"
+   },
+   {
+    "id": "ing-cebolla",
+    "categoria": "toppings",
+    "nombre": "Cebolla morada",
+    "descripcion": "",
+    "precio": 3500,
+    "foto": "img/ing/cebolla-c.webp"
+   },
+   {
+    "id": "ing-queso",
+    "categoria": "toppings",
+    "nombre": "Queso",
+    "descripcion": "",
+    "precio": 4500,
+    "foto": "img/ing/queso-c.webp"
+   },
+   {
+    "id": "ing-lechuga",
+    "categoria": "toppings",
+    "nombre": "Lechuga",
+    "descripcion": "",
+    "precio": 3800,
+    "foto": "img/ing/lechuga-c.webp"
+   },
+   {
+    "id": "ing-clasica",
+    "categoria": "aderezo",
+    "nombre": "Clásica",
+    "descripcion": "Aceite de oliva, vinagre, lima, sal.",
+    "precio": 1650
+   },
+   {
+    "id": "ing-nuez",
+    "categoria": "aderezo",
+    "nombre": "De nuez",
+    "descripcion": "Nueces tostadas, miel, lima, aceite de oliva, sal.",
+    "precio": 1650
+   },
+   {
+    "id": "ing-asiatica",
+    "categoria": "aderezo",
+    "nombre": "Asiática",
+    "descripcion": "Salsa de soja, pasta de maní, sriracha.",
+    "precio": 1650
+   },
+   {
+    "id": "ing-yogurt",
+    "categoria": "aderezo",
+    "nombre": "Yogurt",
+    "descripcion": "Yogurt, aceite de oliva, lima.",
+    "precio": 1650
+   },
+   {
+    "id": "plato",
+    "categoria": "armado",
+    "nombre": "Tu plato",
+    "descripcion": "El plato que se arma en la web.",
+    "precio": null,
+    "foto": "img/plato.webp",
+    "variantes": [
+     {
+      "id": "4",
+      "nombre": "4 ingredientes",
+      "precio": 0
+     },
+     {
+      "id": "6",
+      "nombre": "6 ingredientes",
+      "precio": 0
+     }
+    ],
+    "adicionales": [
+     {
+      "id": "ing-fideos-kale",
+      "nombre": "Fideos de kale",
+      "precio": 7500
+     },
+     {
+      "id": "ing-yamani",
+      "nombre": "Arroz yamaní",
+      "precio": 7000
+     },
+     {
+      "id": "ing-quinoa",
+      "nombre": "Quínoa",
+      "precio": 7900
+     },
+     {
+      "id": "ing-fideos-arroz",
+      "nombre": "Fideos de arroz",
+      "precio": 7800
+     },
+     {
+      "id": "ing-verdes",
+      "nombre": "Mix de verdes",
+      "precio": 6200
+     },
+     {
+      "id": "ing-lentejas",
+      "nombre": "Lentejas",
+      "precio": 7100
+     },
+     {
+      "id": "ing-tofu",
+      "nombre": "Tofu orgánico",
+      "precio": 9800
+     },
+     {
+      "id": "ing-langostinos",
+      "nombre": "Langostinos",
+      "precio": 11000
+     },
+     {
+      "id": "ing-pollo",
+      "nombre": "Pollo pastoril",
+      "precio": 9100
+     },
+     {
+      "id": "ing-lomo",
+      "nombre": "Lomo",
+      "precio": 14900
+     },
+     {
+      "id": "ing-huevo",
+      "nombre": "Huevo mollet",
+      "precio": 5000
+     },
+     {
+      "id": "ing-halloumi",
+      "nombre": "Halloumi",
+      "precio": 9600
+     },
+     {
+      "id": "ing-trucha",
+      "nombre": "Trucha",
+      "precio": 14100
+     },
+     {
+      "id": "ing-palta",
+      "nombre": "Palta",
+      "precio": 4600
+     },
+     {
+      "id": "ing-cherry",
+      "nombre": "Tomate cherry",
+      "precio": 3800
+     },
+     {
+      "id": "ing-choclo",
+      "nombre": "Choclo",
+      "precio": 3600
+     },
+     {
+      "id": "ing-pickles",
+      "nombre": "Pickles de cebolla",
+      "precio": 4100
+     },
+     {
+      "id": "ing-edamame",
+      "nombre": "Edamame",
+      "precio": 4600
+     },
+     {
+      "id": "ing-portobello",
+      "nombre": "Hongos portobello",
+      "precio": 5500
+     },
+     {
+      "id": "ing-boniatos",
+      "nombre": "Boniatos al curry",
+      "precio": 4800
+     },
+     {
+      "id": "ing-brocoli",
+      "nombre": "Brócoli",
+      "precio": 4500
+     },
+     {
+      "id": "ing-zanahorias",
+      "nombre": "Zanahorias asadas",
+      "precio": 4400
+     },
+     {
+      "id": "ing-remolacha",
+      "nombre": "Remolacha",
+      "precio": 4000
+     },
+     {
+      "id": "ing-mango",
+      "nombre": "Pickles de mango",
+      "precio": 4500
+     },
+     {
+      "id": "ing-almendras",
+      "nombre": "Almendras tostadas",
+      "precio": 5000
+     },
+     {
+      "id": "ing-stracciatella",
+      "nombre": "Stracciatella",
+      "precio": 6100
+     },
+     {
+      "id": "ing-reliquia",
+      "nombre": "Tomate reliquia",
+      "precio": 5900
+     },
+     {
+      "id": "ing-esparragos",
+      "nombre": "Espárragos",
+      "precio": 4700
+     },
+     {
+      "id": "ing-calabaza",
+      "nombre": "Calabaza",
+      "precio": 4800
+     },
+     {
+      "id": "ing-coliflor",
+      "nombre": "Coliflor gratinado",
+      "precio": 4900
+     },
+     {
+      "id": "ing-espinaca",
+      "nombre": "Espinaca",
+      "precio": 4700
+     },
+     {
+      "id": "ing-papines",
+      "nombre": "Papines",
+      "precio": 4300
+     },
+     {
+      "id": "ing-batata",
+      "nombre": "Batata",
+      "precio": 4600
+     },
+     {
+      "id": "ing-zucchini",
+      "nombre": "Zucchini",
+      "precio": 4550
+     },
+     {
+      "id": "ing-cebolla",
+      "nombre": "Cebolla morada",
+      "precio": 3500
+     },
+     {
+      "id": "ing-queso",
+      "nombre": "Queso",
+      "precio": 4500
+     },
+     {
+      "id": "ing-lechuga",
+      "nombre": "Lechuga",
+      "precio": 3800
+     },
+     {
+      "id": "ing-clasica",
+      "nombre": "Vinagreta clásica",
+      "precio": 1650
+     },
+     {
+      "id": "ing-nuez",
+      "nombre": "Vinagreta de nuez",
+      "precio": 1650
+     },
+     {
+      "id": "ing-asiatica",
+      "nombre": "Vinagreta asiática",
+      "precio": 1650
+     },
+     {
+      "id": "ing-yogurt",
+      "nombre": "Vinagreta yogurt",
+      "precio": 1650
+     }
+    ]
+   }
+  ]
+ },
+ "textos": {
+  "tuPedido": "Tu dosis",
+  "verPedido": "Ver tu dosis",
+  "carritoVacio": "Todavía no hay nada",
+  "carritoVacioSub": "Armá tu plato o elegí algo de la carta.",
+  "seguir": "Seguir mirando",
+  "enviarPedido": "Enviar el pedido"
+ }
+}
