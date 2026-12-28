@@ -7,7 +7,7 @@ let kit=null,prods=[],cats=[];
 
 /* ---------- la carta manda: ingredientes y precios salen del panel ---------- */
 const C={base:[],proteina:[],toppings:[],aderezo:[]},I={},COL={clasica:'#D9BE3C',nuez:'#B98148',asiatica:'#7A3A1E',yogurt:'#FFF9EC'};
-function leerIngredientes(){for(const p in C){C[p]=prods.filter(x=>x.categoria===p&&x.disponible!==false&&x.precio!=null).map(x=>{const id=x.id.replace(/^ing-/,'');return [id,x.nombre,x.precio,p==='aderezo'?(COL[id]||'#D9BE3C'):undefined]});
+function leerIngredientes(){for(const k in I)delete I[k];for(const p in C){C[p]=prods.filter(x=>x.categoria===p&&x.disponible!==false&&x.precio!=null).map(x=>{const id=x.id.replace(/^ing-/,'');return [id,x.nombre,x.precio,p==='aderezo'?(COL[id]||'#D9BE3C'):undefined]});
   for(const [id,n,pr,c] of C[p])I[id]={id,n,pr,c,p}}}
 async function sincronizarPlato(){const pl=prods.find(p=>p.id==='plato');if(!pl)return;
   const ad=Object.values(C).flat().map(([id,n,pr,c])=>({id:'ing-'+id,nombre:c?'Vinagreta '+n.toLowerCase():n,precio:pr}));
@@ -174,9 +174,9 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 function contar(){const n=(kit?.carrito.lineas||[]).reduce((a,l)=>a+l.cant,0);$('#cuantos').textContent=n;$$('.cu').forEach(x=>x.textContent=n)}
 document.addEventListener('kit:carrito',contar);
 async function refrescar(primera){[prods,cats]=await Promise.all([kit.store.getProductos(),kit.store.getCategorias()]);leerIngredientes();if(await sincronizarPlato())prods=await kit.store.getProductos();
-  if(primera)ir('base');else{fichas();pintar()}bloques();ponerJugo(ji);contar();if(cual)pintarHoja(cual)}
+  if(primera)ir('base');else{slots.forEach((x,i)=>{if(x&&!I[x])sacar(i)});if(ade&&!I[ade])ade=null;fichas();pintar()}bloques();ponerJugo(ji);contar();if(cual)pintarHoja(cual)}
 kit=await initKit({config:'cliente.json',carrito:{fab:false},imagenes:{lqip:'img/lqip.json'},badgeTexto:'Probá el panel del dueño'});
 await kit.carrito.listo;await refrescar(true);local(kit.carrito.sucursal?.id||'colegiales');medir();andar();
 kit.store.onChange(()=>refrescar(false));window.kit=kit;
-new IntersectionObserver((es,o)=>{if(!es[0].isIntersecting)return;o.disconnect();let i=0;(function uno(){if(!demo||i>=6||S!==6)return;poner(MUESTRA[i],i);i++;pintar();auto=setTimeout(i<6?uno:()=>{if(demo){ade='yogurt';pintar()}},quieto?0:300)})()},{threshold:.35}).observe(mesa);
+new IntersectionObserver((es,o)=>{if(!es[0].isIntersecting)return;o.disconnect();let i=0;(function uno(){if(!demo||i>=6||S!==6)return;if(I[MUESTRA[i]])poner(MUESTRA[i],i);i++;pintar();auto=setTimeout(i<6?uno:()=>{if(demo&&I.yogurt){ade='yogurt';pintar()}},quieto?0:300)})()},{threshold:.35}).observe(mesa);
 
